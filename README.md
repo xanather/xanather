@@ -11,11 +11,11 @@ Building a company 🏢! Tough work 🦈!
 
 Grateful for being born in Western Australia 🇦🇺🦘, rich in opportunities, and respect the custodians, values and laws of the land!
 
-- ------------
+- - ------------
 
 On break till new year then we cook
 
-- ------------
+- - ------------
 
 ![img.png](img.png)
 
@@ -27,7 +27,7 @@ AFCA complaints headed to jurisdiction: 3
 
 Damage seeking compensation index: 
 
-$39,720,000
+$41,720,000
 =============
 
 70% of above will go to other victims that reach out if/when they feel safe.
@@ -35,20 +35,20 @@ $39,720,000
 _Now would be the time for a lawyer to reach out to me to freeze the number above, probably not the one that didn't do her fiduciary duty after my whistle-blowing in March. Use jordan_root2@proton.me to skip the DNS poisoning impersonation which is likely active there._
 
 Penalty market prices:
-- - Every detected mouth breather stalker drone is an extra $400k, at-least bring them back to the train line cowards.
-- - Every detected mouth breather stalker drone with a stingray is an extra $2m, and risks a citizen arrest.
-- - Every new video on that damn channel is another $1.6m. Surely you just create another channel that I can't see, even if you think the number above is a bluff, wtf going on?
-- - Identity fraud at any bank is another $8m.
-- - Under the table hush money attempt in any form is $800k.
-- - Discord interception is $1.2m.
-- - Phone call interception is $2m. The stingray went for the heart but there was none there, it died 10 months ago!
-- - Intimidating my friends, just because you can't control me is $2m.
+- - - Every detected mouth breather stalker drone is an extra $400k, at-least bring them back to the train line cowards.
+- - - Every detected mouth breather stalker drone with a stingray is an extra $2m, and risks a citizen arrest.
+- - - Every new video on that damn channel is another $1.6m. Surely you just create another channel that I can't see, even if you think the number above is a bluff, wtf going on?
+- - - Identity fraud at any bank is another $8m.
+- - - Under the table hush money attempt in any form is $800k.
+- - - Discord interception is $1.2m.
+- - - Phone call interception is $2m. The stingray went for the heart but there was none there, it died 10 months ago!
+- - - Intimidating my friends, just because you can't control me is $2m.
 
 I think my job as a citizen is done here, trust your gut
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCawwCsAAKCRBFtSsfzOml
-gOkxAQD8XSfPqTH87xKv0QdRDLo3aapDiJwMD9n95NEo60nqCQD/WlWKuZMZGEnk
-0h9/OPHEp5y0TdV46a86slC8c3FYOAs=
-=+QJw
+iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCawwDDwAKCRBFtSsfzOml
+gEpLAP9DkN834r5WvpgGcwRmetHFOSHm5huoRWr1pbpVkS5jvQD+I+705ek0Gqmt
+C589da8nXBNK8SFo2HfITCIbv3xowAI=
+=t9ne
 -----END PGP SIGNATURE-----
