@@ -27,7 +27,7 @@ AFCA complaints headed to jurisdiction: 3
 
 Damage seeking compensation index: 
 
-$39,320,000
+$39,720,000
 =============
 
 70% of above will go to other victims that reach out if/when they feel safe.
