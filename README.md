@@ -25,9 +25,11 @@ Daily alive heartbeat commit status: https://open.spotify.com/track/7fPrIZVmaw4v
 
 AFCA complaints headed to jurisdiction: 3
 
+⚠️ YouTube channel of intimidation has gone rogue it seems ☯︎, expensive!
+
 Damage seeking compensation index: 
 
-$42,920,000
+$47,720,000
 =============
 
 70% of above will go to other victims that reach out if/when they feel safe.
@@ -47,8 +49,8 @@ Penalty market prices:
 I think my job as a citizen is done here, trust your gut
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCawwFTwAKCRBFtSsfzOml
-gJUtAQDJn1lePLdWXK4vD4lsCZQOK4WkRPJbr6s+4I0V3opPPgEA95Rllz2XSzvd
-+wthKCoLHdpw4CCVGwNkdF2Kb9s04AQ=
-=ByCi
+iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCawzk5wAKCRBFtSsfzOml
+gGiRAP0Xj1o/VJrGcXGZt9+As6zscn1O5BOrmZsz/fSGk+ZHHwD/SSRHuuSHcxgy
+oUo3S/LvHN0tVPLyfRkChP5OzToWNQU=
+=S24X
 -----END PGP SIGNATURE-----
