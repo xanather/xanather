@@ -26,6 +26,8 @@ On break till new year then we cook
 
 ![img.png](img.png)
 
+Daily alive heartbeat commit: https://open.spotify.com/track/4Anr0sPmYqXkrgDX9UkhuP?si=87f8f2ec5ecc4182
+
 DAMAGE SEEKING COMPENSATION INDEX: $47,720,000
 =============
 
@@ -38,8 +40,8 @@ Now leave me, my family and friends alone for the fourth time.
 Figure your own shit out I DO NOT want any part of it.
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCaw2ktQAKCRBFtSsfzOml
-gDanAP9OStmUJdN07/sBGfB3marFv+HXE3Uc0NZYiFrLXECEwQEAzXV9Kv9mVtSg
-LNw1UIRTqTzlPNkEvzOt8bEw2UoNzw4=
-=GShs
+iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCaw7MzAAKCRBFtSsfzOml
+gJEpAQCw8WYxvhcgftLj0pmxxXBIUTfxYM/Ew9M6nX98GL0ddQEA+cRC8AU5PeNL
+4qjQKeP18fthAOD02o/fCbkm1++/XwI=
+=UhVy
 -----END PGP SIGNATURE-----
