@@ -17,7 +17,7 @@ On break till new year then we cook
 
 - ------------
 
-Rambles for former employer that I know stalk this page after escaping the hypercube, best to ignore it, it will make the problem go away:
+Rambles for former 'investors' that I know stalk this page after escaping the hypercube, best to ignore it, it will make the problem go away:
 
 Daily alive heartbeat commit: https://open.spotify.com/track/0QNSgg2CPslZbcvKmkFN0N?si=2edd12274da4441d
 
@@ -36,8 +36,8 @@ Now leave me, my family and friends alone for the fourth time.
 Figure your own shit out I DO NOT want any part of it.
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCaw+IpAAKCRBFtSsfzOml
-gJQgAQC92Lfu20nFazCRozVG3xLvARuDyGfGn2EmaMXSxT8YRAEAxbQx1KtOJWXz
-2u0IvYv8phSabT5Qc872i6AJPafS8AA=
-=STBQ
+iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCaw+JcQAKCRBFtSsfzOml
+gAgDAQDbPnHe4P2K/TA90DsJiPMH/nBfOnshkxpjDxijGisJHAEAtYdMVBn+jpY2
+H5fHwFDwGVzsq40xSwhgtEKQzSVXlA4=
+=UFt5
 -----END PGP SIGNATURE-----
