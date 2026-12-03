@@ -17,6 +17,10 @@ On break till new year then we cook
 
 - ------------
 
+Days until I flee the country in the event of national security systemic failure: 393
+
+- ------------
+
 Rambles for former 'investors' that I know stalk this page after escaping the hypercube, best to ignore it, it will make the problem go away:
 
 Daily alive heartbeat commit: https://open.spotify.com/track/6nwJbTWGcUUB7QqeI6eiQd?si=c26433b438334cdf
@@ -36,8 +40,8 @@ Now leave me, my family and friends alone for the fourth time.
 Figure your own shit out I DO NOT want any part of it.
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCaxDgPwAKCRBFtSsfzOml
-gHTPAP4/fHQ5eZxdTSsLCHKXTTROcMvheIq27fGBGaJSH9x07wEAmODBobzelphG
-74NH3WNRvF/BoLrH0YMi/CC/LKhD8AU=
-=NxpQ
+iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCaxELCwAKCRBFtSsfzOml
+gMXJAP9s/4u0zgluvOGLlXKX1lmbqOjnbufmHsAuQBxXse0DPAD+Le8TvlL6gd3K
+Nr+vk9WOExpXsgFSX3aXjQDEY86bTQU=
+=odUn
 -----END PGP SIGNATURE-----
