@@ -21,11 +21,11 @@ Days until I flee the country in the event of national security systemic failure
 
 - ------------
 
-**9,000**
+***9000***
 
 Rambles for former 'investors' that I know stalk this page after escaping the hypercube, best to ignore it, it will make the problem go away:
 
-Damage seeking compensation index: $51,720,000
+Damage seeking compensation index: $55,720,000
 
 $4m per friend intimidation instance that I notice, I'll be honest the above figure relies on many things successfully happening that I have no control over. I trying.
 
@@ -42,8 +42,8 @@ I have been irrevocably heartbroken by those I trusted.
 Now leave me, my family and friends alone for the fourth time.
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCaxGRZwAKCRBFtSsfzOml
-gLitAQD6yWfJz3dHlgaP/YpIF3qgXpj0XogT3XGCwdkJUaA6nQEA9GOVTOK8xWlN
-/Eg5l7m/eeblfFIwUH9zXkd0Cv70ogs=
-=1Qn/
+iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCaxGSDwAKCRBFtSsfzOml
+gEwuAP9J1FSMKFomKwbc+xyDnGtBB012WlIMxRmeB0JiRu3eOwEA4J8lxZouI3jd
+immXUi8zTlxZyfcjyuH82MWWs2nkJwY=
+=EF0N
 -----END PGP SIGNATURE-----
