@@ -17,19 +17,19 @@ On break till new year then we cook
 
 - ------------
 
-Days until I flee the country in the event of national security systemic failure: 393
+Days until I flee the country in the event of national security systemic failure: 392
 
 - ------------
 
-9,000
-
-- ------------
+**9,000**
 
 Rambles for former 'investors' that I know stalk this page after escaping the hypercube, best to ignore it, it will make the problem go away:
 
-Daily alive heartbeat commit: https://open.spotify.com/track/6nwJbTWGcUUB7QqeI6eiQd?si=c26433b438334cdf
+Damage seeking compensation index: $51,720,000
 
-Damage seeking compensation index: $47,720,000
+$4m per friend intimidation instance that I notice, I'll be honest the above figure relies on many things successfully happening that I have no control over. I trying.
+
+Daily alive heartbeat commit: https://open.spotify.com/track/6nwJbTWGcUUB7QqeI6eiQd?si=c26433b438334cdf
 
 **[open.spotify.com: serenity is wanted](https://open.spotify.com/track/1iWcLEu32kPX4O1m37OOZN?si=b2c7760dcb364427)**
 
@@ -40,12 +40,10 @@ I think my job as a citizen is done here, trust your gut.
 I have been irrevocably heartbroken by those I trusted.
 
 Now leave me, my family and friends alone for the fourth time.
-
-Figure your own shit out I DO NOT want any part of it.
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCaxF3CAAKCRBFtSsfzOml
-gL8xAQCT+2XwOSLzZaZPyBnB7di5CJ+HnTVL0Ajiw+hfK17KdgD8C2+wvNMoP0QF
-i8MadegORu7nYytETiVCPY2Ktkw9SgA=
-=sx50
+iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCaxGRZwAKCRBFtSsfzOml
+gLitAQD6yWfJz3dHlgaP/YpIF3qgXpj0XogT3XGCwdkJUaA6nQEA9GOVTOK8xWlN
+/Eg5l7m/eeblfFIwUH9zXkd0Cv70ogs=
+=1Qn/
 -----END PGP SIGNATURE-----
