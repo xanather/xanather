@@ -1,18 +1,22 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-***[Super Human](https://open.spotify.com/track/6nwJbTWGcUUB7QqeI6eiQd?si=c000429bbfd2499d)***
+***[Don't Do It](https://open.spotify.com/track/7wdGYSH7YLolh6NSjCwZZf?si=2fb8ffe49320442f)***
 =============
 
-Being gaslit the entire year but managed to not mentally explode. Can't build a company when everyone I connect with just gets hacked and fed literal dog-shit.
+Artifacts that survive the $1m malware
 
-"Major Australian corporations are at an emergency briefing with the Australian Signals Directorate and the corporate and banking regulators to address cyber risks. - December 10 2026"
+![img.png](img.png)
+
+![img_2.png](img_2.png)
+
+Do not contest the **order** and then leave me alone. Save everyones time.
 
 ![img_5.jpg](img_5.jpg)
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCaxveRQAKCRBFtSsfzOml
-gJycAP9FHfLzg3Cfh1JMmhqfjCD/lGGTCd5e1Cbmum84Gi2yKwEAnSKEJzW17smG
-NiqZ+gtB3APKpFu+u/BuHBcXt5OOWAI=
-=/3i1
+iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCax5Y7gAKCRBFtSsfzOml
+gFh8AP4r3XI98b0CYbW0GlFtNPLyf9NtnFhmC+Sa2WIurd9QwAEA18FO8Appfr/y
+6rFicq8CZkeKtdAaX/d2GA8cKjLW0w8=
+=rUWB
 -----END PGP SIGNATURE-----
