@@ -1,7 +1,7 @@
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
-***[Don't Do It](https://open.spotify.com/track/7wdGYSH7YLolh6NSjCwZZf?si=2fb8ffe49320442f)***
+***[Exchange Finale](https://open.spotify.com/track/5dijLSz8a493xqwRvg6zYq?si=4708615351ca46f0)***
 =============
 
 Artifacts that survive the $1m malware
@@ -19,8 +19,8 @@ Extra song: [Sunrise Prelude](https://open.spotify.com/track/5EkLu4IaWJuFfDlPdCt
 ![img_5.jpg](img_5.jpg)
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCax6sfwAKCRBFtSsfzOml
-gMMSAP9JFJjT622xb/m8NON6mmEW2kaQ3cUUgKTnWbpJC+Z3UwD/ZgLcF3UWql15
-7Uk8HAB0EUOvYldgYNPKBbZ61EClxwk=
-=FNEV
+iHUEARYKAB0WIQTuiVwU6jGSY23MnANFtSsfzOmlgAUCax/WPAAKCRBFtSsfzOml
+gD+vAP9knBGC0KLzLirEEcZHYWm8G0Fx8oGTLGpaRLH/WL+mogEA1VZ4ONAYzzEs
+ovEJCi66A2RqTGDN4TrXam1zPTUKcQs=
+=x7nt
 -----END PGP SIGNATURE-----
