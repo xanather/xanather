@@ -10,4 +10,4 @@ Grateful for being born in Western Australia 🇦🇺🦘, rich in opportunities
 
 ------
 
-Good luck!
+Lol, good luck!
