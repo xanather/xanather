@@ -60,4 +60,4 @@ Iyr9RJu4jWIJmaA1nOHECg==
 =QLX3
 -----END PGP PUBLIC KEY BLOCK-----
 ```
-Anything else without those keys attached is not me, I don't make phone calls.
+Anything else without those keys attached is not me, I don't make phone calls nor text messages.
