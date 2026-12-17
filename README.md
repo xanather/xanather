@@ -35,7 +35,7 @@ AIE0DxTQUfwrYi/ayVsBZnYGktmFTu2ONDCjzgTbhOgO
 =Xtkf
 -----END PGP PUBLIC KEY BLOCK-----
 ```
-My Email GPG/MIME Public Key:
+My Email GPG/MIME Public Key (`me@jordansingh.com`, `jordan@viron.io`, `jordan_root2@proton.me`):
 ```
 pub   ed25519 2026-03-17 [SC]
       8636 831B 724B 6227 A4AE  09FD 2080 5FAD 16DD ED25
