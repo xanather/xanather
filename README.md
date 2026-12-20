@@ -60,6 +60,6 @@ Iyr9RJu4jWIJmaA1nOHECg==
 =QLX3
 -----END PGP PUBLIC KEY BLOCK-----
 ```
-Anything else without those keys attached is not me, I don't make phone calls nor text messages to anyone.
+Anything else without those keys attached is not me, I don't make phone calls nor text messages to anyone other than immediate family.
 
-Most recent Bitcoin block hash at time of commit: `980,769` `00000000000000000001ad0cd527648fd2873e0becf764fdf454b48e44db0410`
+Most recent Bitcoin block hash at time of commit: `980,907` `000000000000000000006948a4a84bf6f43b03f0c0ad4a438602a92cdeaede32`
