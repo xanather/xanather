@@ -4,7 +4,7 @@ Low-level programming since 2009 🌐.
 
 Building a company 🏢! Tough work 🦈!
 
-Grateful for being born in Western Australia 🇦🇺🦘, rich in opportunities, and respect the custodians, values and laws of the land
+Grateful for being born in Western Australia 🇦🇺🦘, rich in opportunities, and respect the custodians, values and laws of the land.
 
 -----
 
@@ -61,5 +61,3 @@ Iyr9RJu4jWIJmaA1nOHECg==
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 Anything else without those keys attached is not me, I don't make phone calls nor text messages to anyone other than immediate family.
-
-Most recent Bitcoin block hash at time of commit: `981,779` `00000000000000000000fcb66f6c8ed2be3319790d83ca047edb9f444c0f672c`
